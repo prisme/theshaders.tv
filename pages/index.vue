@@ -13,7 +13,7 @@
       <div class="shdrs__social">
         <a class="shdrs__ig" target="_blank" href="//instagram.com/theshaders.tv">instagram</a><a class="shdrs__fb" target="_blank" href="//facebook.com/theshaders.tv">facebook</a
         ><a class="shdrs__tw" target="_blank" href="//twitter.com/theshaders">twitter</a><a class="shdrs__vm" target="_blank" href="//vimeo.com/theshaders">vimeo</a
-        ><a class="shdrs__mailto" target="_blank" href="hello@theshaders.tv">say hi</a>
+        ><a class="shdrs__mailto" target="_blank" href="mailto:hello@theshaders.fr">say hi</a>
       </div>
     </div>
     <div class="shdrs__bio" :class="{ '-muted': !isBioVisible }">

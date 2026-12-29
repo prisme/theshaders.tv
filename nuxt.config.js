@@ -52,7 +52,7 @@ export default {
       author: title,
       ogSiteName: title,
       ogDescription: description,
-      ogHost: "https://www.theshaders.tv",
+      ogHost: "https://www.theshaders.fr",
       ogImage: "/images/fb_img.jpg",
       twitterCard: "summary_large_image",
       twitterSite: "@theshaders",
