@@ -30,7 +30,7 @@
     </div>
 
     <div class="shdrs__bio-toggle" :class="{ '-muted': !isBioVisible }" @click="isBioVisible = !isBioVisible">manifest</div>
-    <div class="shdrs__sound-toggle" :class="{ '-muted': isMuted }" @click="isMuted = !isMuted">sound</div>
+    <div class="shdrs__sound-toggle" :class="{ '-muted': isMuted }" @click="isMuted = !isMuted">experience</div>
   </div>
 </template>
 
