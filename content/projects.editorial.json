@@ -1,0 +1,443 @@
+{
+ "version": 1,
+ "projects": [
+  {
+   "slug": "collective-1",
+   "colls": "collective-1",
+   "title": "Collective 1",
+   "years": "2022",
+   "sortYear": 2022,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "projection mapping",
+     "live visuals"
+    ],
+    "fr": [
+     "mapping",
+     "création visuelle live"
+    ]
+   },
+   "summary": {
+    "en": "Projection mapping on a facade during Collective 1, 2022.",
+    "fr": "Mapping sur façade pendant Collective 1, 2022."
+   },
+   "body": {
+    "en": "Draft — iPhone documentation of the 2022 Collective 1 night: projected patterns across a building facade, seen from the street.",
+    "fr": "Brouillon — documentation iPhone de la nuit Collective 1 2022 : motifs projetés sur une façade, vue depuis la rue."
+   },
+   "credits": [
+    {
+     "role": {
+      "en": "Photos",
+      "fr": "Photos"
+     },
+     "name": ""
+    }
+   ],
+   "cover": "IMG_3276.HEIC",
+   "reels": []
+  },
+  {
+   "slug": "seth-razance",
+   "colls": "seth-razance",
+   "title": "Seth Razance",
+   "years": "2022",
+   "sortYear": 2022,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "led wall",
+     "live visuals"
+    ],
+    "fr": [
+     "mur LED",
+     "création visuelle live"
+    ]
+   },
+   "summary": {
+    "en": "LED wall study in red, green and blue — 2022.",
+    "fr": "Étude de mur LED en rouge, vert et bleu — 2022."
+   },
+   "body": {
+    "en": "Draft — documentation of a 2022 LED-wall setup: red, green and blue fields on modular panels, photographed on iPhone.",
+    "fr": "Brouillon — documentation d'un dispositif de mur LED de 2022 : aplats rouge, vert et bleu sur panneaux modulaires, photographiés à l'iPhone."
+   },
+   "credits": [],
+   "cover": "IMG_0245.JPG",
+   "reels": [
+    "reel_seth_razance_2022"
+   ]
+  },
+  {
+   "slug": "pxl-rgnl",
+   "colls": [
+    "pxl-rgnl",
+    "pxl-rgnl-1-3"
+   ],
+   "title": "PXL RGNL",
+   "years": "2018",
+   "sortYear": 2018,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "stage design",
+     "live visuals"
+    ],
+    "fr": [
+     "scénographie",
+     "création visuelle live"
+    ]
+   },
+   "summary": {
+    "en": "Modular RGB light panels and live visuals for PXL RGNL, 2018.",
+    "fr": "Panneaux lumineux RGB modulaires et création visuelle live pour PXL RGNL, 2018."
+   },
+   "body": {
+    "en": "Draft — PXL RGNL installation: modular RGB panels arranged as a wall, photos of the show and of the panel tests, plus the PIXL 01 poster artwork.",
+    "fr": "Brouillon — installation PXL RGNL : panneaux RGB modulaires disposés en mur, photos du show et des tests, plus l'affiche PIXL 01."
+   },
+   "credits": [],
+   "cover": "IMG_3085.jpg",
+   "reels": []
+  },
+  {
+   "slug": "imerse",
+   "colls": "imerse",
+   "title": "IMERSE",
+   "years": "2017",
+   "sortYear": 2017,
+   "venue": "Carreau du Temple",
+   "city": "Paris",
+   "kinds": {
+    "en": [
+     "live visuals",
+     "residency"
+    ],
+    "fr": [
+     "création visuelle live",
+     "résidence"
+    ]
+   },
+   "summary": {
+    "en": "Live visuals and residency at Carreau du Temple, Paris, October 2017.",
+    "fr": "Création visuelle live et résidence au Carreau du Temple, Paris, octobre 2017."
+   },
+   "body": {
+    "en": "Draft — IMERSE, Carreau du Temple (21 October 2017): projections, laser beams, silhouettes and public; press visuals for the guest artists (Takami Nakamoto, Fraction, Trêve…).",
+    "fr": "Brouillon — IMERSE, Carreau du Temple (21 octobre 2017) : projections, faisceaux lasers, silhouettes et public ; visuels presse pour les artistes invités (Takami Nakamoto, Fraction, Trêve…)."
+   },
+   "credits": [
+    {
+     "role": {
+      "en": "Photos",
+      "fr": "Photos"
+     },
+     "name": ""
+    }
+   ],
+   "cover": "20171021_212755.jpg",
+   "reels": [
+    "reel_imerse_orb",
+    "reel_imerse_2017"
+   ]
+  },
+  {
+   "slug": "hal",
+   "colls": "hal",
+   "title": "HAL",
+   "years": "2017",
+   "sortYear": 2017,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "projection",
+     "light art"
+    ],
+    "fr": [
+     "projection",
+     "art lumière"
+    ]
+   },
+   "summary": {
+    "en": "HAL — night projection on stone architecture, 2017.",
+    "fr": "HAL — projection nocturne sur architecture de pierre, 2017."
+   },
+   "body": {
+    "en": "Draft — HAL: a night-time projection onto a stone monument, photographed from the public space.",
+    "fr": "Brouillon — HAL : projection nocturne sur un monument de pierre, photographiée depuis l'espace public."
+   },
+   "credits": [],
+   "cover": "V2-IMG_9195.jpg",
+   "reels": []
+  },
+  {
+   "slug": "yny",
+   "colls": "yny",
+   "title": "YnY — Ultra Noir",
+   "years": "2017",
+   "sortYear": 2017,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "visual identity",
+     "stage design"
+    ],
+    "fr": [
+     "identité visuelle",
+     "scénographie"
+    ]
+   },
+   "summary": {
+    "en": "Ultra Noir visual materials for YnY, 2017.",
+    "fr": "Visuels Ultra Noir pour YnY, 2017."
+   },
+   "body": {
+    "en": "Draft — Ultra Noir: stage design and visual materials for the YnY session.",
+    "fr": "Brouillon — Ultra Noir : scénographie et supports visuels pour la session YnY."
+   },
+   "credits": [],
+   "cover": "yy-03-6F1C.jpg",
+   "reels": []
+  },
+  {
+   "slug": "insomnia",
+   "colls": "insomnia",
+   "title": "Insomnia",
+   "years": "2016–2017",
+   "sortYear": 2016,
+   "venue": "Appolonia",
+   "city": "Paris",
+   "kinds": {
+    "en": [
+     "live visuals",
+     "club"
+    ],
+    "fr": [
+     "création visuelle live",
+     "club"
+    ]
+   },
+   "summary": {
+    "en": "Club nights at Appolonia — Insomnia, Hallowe'en and anniversary editions.",
+    "fr": "Nuits club à Appolonia — Insomnia, Halloween et éditions anniversaires."
+   },
+   "body": {
+    "en": "Draft — Insomnia at Appolonia: laser fields, colour strobes and crowd; press photos carry the Insomnia (ИЗОМИЯ) watermark.",
+    "fr": "Brouillon — Insomnia à Appolonia : lasers, stroboscopes couleur et foule ; les photos presse portent le filigrane Insomnia (ИЗОМИЯ)."
+   },
+   "credits": [
+    {
+     "role": {
+      "en": "Photos",
+      "fr": "Photos"
+     },
+     "name": "Insomnia press"
+    }
+   ],
+   "cover": "Insomnia2_08.jpg",
+   "reels": []
+  },
+  {
+   "slug": "sinestesi",
+   "colls": "sinestesi",
+   "title": "Sinestesi",
+   "years": "2016",
+   "sortYear": 2016,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "live visuals",
+     "festival"
+    ],
+    "fr": [
+     "création visuelle live",
+     "festival"
+    ]
+   },
+   "summary": {
+    "en": "Live visuals for Sinestesi, 2016.",
+    "fr": "Création visuelle live pour Sinestesi, 2016."
+   },
+   "body": {
+    "en": "Draft — Sinestesi 2016: projected graphics, DJ booth and crowd, photographed by a DSLR photographer across the night.",
+    "fr": "Brouillon — Sinestesi 2016 : graphismes projetés, DJ booth et public, photographiés au reflex pendant la nuit."
+   },
+   "credits": [
+    {
+     "role": {
+      "en": "Photos",
+      "fr": "Photos"
+     },
+     "name": ""
+    }
+   ],
+   "cover": "DSC_1422.jpg",
+   "reels": [
+    "reel_sinestesi_2016"
+   ]
+  },
+  {
+   "slug": "reset-bali",
+   "colls": "re-set-bali",
+   "title": "(re)set Bali",
+   "years": "2016–2017",
+   "sortYear": 2016,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "stage design",
+     "light installation"
+    ],
+    "fr": [
+     "scénographie",
+     "installation lumière"
+    ]
+   },
+   "summary": {
+    "en": "(re)set Bali — stage and light installation, 2016–2017.",
+    "fr": "(re)set Bali — scénographie et installation lumière, 2016–2017."
+   },
+   "body": {
+    "en": "Draft — (re)set Bali: tent, stage and light installation photographed at night.",
+    "fr": "Brouillon — (re)set Bali : tente, scène et installation lumière photographiées de nuit."
+   },
+   "credits": [],
+   "cover": "IMG_9782.jpg",
+   "reels": []
+  },
+  {
+   "slug": "taur-monolights",
+   "colls": "02-taur-monolights",
+   "title": "Taur MonoLights",
+   "years": "2016–2017",
+   "sortYear": 2016,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "workshop",
+     "light panels"
+    ],
+    "fr": [
+     "atelier",
+     "panneaux lumineux"
+    ]
+   },
+   "summary": {
+    "en": "Design and build of modular light panels — workshop documentation.",
+    "fr": "Conception et fabrication de panneaux lumineux modulaires — documentation d'atelier."
+   },
+   "body": {
+    "en": "Draft — Taur MonoLights: LED strips, diffusers and panel tests in the workshop, plus the making-of photos of the build.",
+    "fr": "Brouillon — Taur MonoLights : rubans LED, diffuseurs et tests de panneaux à l'atelier, plus les photos de fabrication."
+   },
+   "credits": [],
+   "cover": "IMG_20170520_223001.jpg",
+   "reels": []
+  },
+  {
+   "slug": "holy-house",
+   "colls": "holy-house",
+   "title": "Holy House",
+   "years": "2015–2017",
+   "sortYear": 2015,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "stage design",
+     "live visuals"
+    ],
+    "fr": [
+     "scénographie",
+     "création visuelle live"
+    ]
+   },
+   "summary": {
+    "en": "Stage design and live visuals for Holy House, 2015–2017.",
+    "fr": "Scénographie et création visuelle live pour Holy House, 2015–2017."
+   },
+   "body": {
+    "en": "Draft — Holy House: stage, projections and club nights, documented on photo and short video.",
+    "fr": "Brouillon — Holy House : scène, projections et nuits club, documentées en photo et en vidéo courte."
+   },
+   "credits": [],
+   "cover": "11232943_10153785317113288_3644625915145708055_n.jpg",
+   "reels": []
+  },
+  {
+   "slug": "supernova",
+   "colls": "supernova",
+   "title": "Supernova / Champ magnétique III",
+   "years": "2014",
+   "sortYear": 2014,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "light installation"
+    ],
+    "fr": [
+     "installation lumière"
+    ]
+   },
+   "summary": {
+    "en": "Supernova and Champ magnétique III — 2014.",
+    "fr": "Supernova et Champ magnétique III — 2014."
+   },
+   "body": {
+    "en": "Draft — Supernova / Champ magnétique III (2014): installation photos (©orevo) and event captures.",
+    "fr": "Brouillon — Supernova / Champ magnétique III (2014) : photos de l'installation (©orevo) et captures de l'événement."
+   },
+   "credits": [
+    {
+     "role": {
+      "en": "Photos",
+      "fr": "Photos"
+     },
+     "name": "©orevo"
+    }
+   ],
+   "cover": "252656_10150868387856076_557152703_n.jpg",
+   "reels": []
+  },
+  {
+   "slug": "visuals",
+   "colls": "misc",
+   "title": "Visuals & fragments",
+   "years": "2009–2017",
+   "sortYear": 2013,
+   "venue": "",
+   "city": "",
+   "kinds": {
+    "en": [
+     "visual works"
+    ],
+    "fr": [
+     "œuvres visuelles"
+    ]
+   },
+   "summary": {
+    "en": "Visual works and archive fragments — 2009–2017.",
+    "fr": "Œuvres visuelles et fragments d'archive — 2009–2017."
+   },
+   "body": {
+    "en": "Draft — ECHOES, colour studies, surfaces: visual works collected across the archive, plus the 2017 reel excerpt.",
+    "fr": "Brouillon — ECHOES, études couleur, surfaces : œuvres visuelles glanées dans l'archive, plus un extrait du reel 2017."
+   },
+   "credits": [],
+   "cover": "bISE dE coULEURS V01.jpg",
+   "reels": [
+    "reel_2017_excerpt"
+   ]
+  }
+ ]
+}

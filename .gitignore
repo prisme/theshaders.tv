@@ -3,9 +3,10 @@ node_modules
 
 # logs
 npm-debug.log
+.DS_Store
 
-# Nuxt build
+# Nuxt build / generate
 .nuxt
-
-# Nuxt generate
+.output
 dist
+.vercel

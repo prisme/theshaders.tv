@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "archive": "archive",
+    "about": "à propos",
+    "instagram": "instagram"
+  },
+  "home": {
+    "claim1": "The Shaders est un collectif d'artistes et de technologues basé à Paris, fondé en 2004.",
+    "claim2": "Visualisation musicale immersive, performance visuelle live, art numérique",
+    "manifestToggle": "manifeste",
+    "soundToggle": "expérience",
+    "manifest": [
+      "Depuis 2004, The Shaders repoussent les limites de la perception commune du temps et de l'espace, en immergeant le public dans des installations scénographiques vidéo et lumière.",
+      "Collectif parisien, The Shaders explore la créativité et l'expérimentation technologique. Forts d'une longue expérience du VJ, ils ont développé une esthétique singulière, faite d'œuvres abstraites devenues leur signature.",
+      "Le collectif excelle à concevoir des performances sur mesure, jouées in situ, qui révèlent un langage visuel synesthésique transmédia. En plaçant le public au cœur de la performance, The Shaders créent une expérience phénoménologique, qui incarne la dimension collective et sociale de l'esprit festif qui nourrit leurs créations.",
+      "L'approche éphémère et singulière de The Shaders matérialise l'unicité de la fête en cours et le sentiment de communion qui en résulte."
+    ]
+  },
+  "archive": {
+    "title": "Archive",
+    "intro": "Une sélection de projets, photographies et films — de 2009 à 2022.",
+    "countProjects": "projets",
+    "countPhotos": "photographies",
+    "countVideos": "films",
+    "empty": "Archive en préparation."
+  },
+  "project": {
+    "photos": "photographies",
+    "videos": "films",
+    "credits": "crédits",
+    "previous": "précédent",
+    "next": "suivant",
+    "back": "tous les projets",
+    "close": "fermer",
+    "photoOf": "sur",
+    "draft": "brouillon"
+  },
+  "about": {
+    "title": "À propos",
+    "manifest": "Manifeste",
+    "contact": "Contact",
+    "follow": "Suivre",
+    "archive": "Archive"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "back": "retour à l'accueil"
+  }
+}

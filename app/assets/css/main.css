@@ -1,0 +1,108 @@
+:root {
+  --bg: #000;
+  --fg: #fff;
+  --muted: rgba(255, 255, 255, 0.56);
+  --line: rgba(255, 255, 255, 0.16);
+  --font: "Libre Franklin", sans-serif;
+  --pad: clamp(1rem, 4vw, 3rem);
+  --maxw: 1440px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+.shell {
+  min-height: 100dvh;
+}
+
+.page {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: calc(5rem + env(safe-area-inset-top)) var(--pad) 5rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: max(0.72em, 11px);
+  color: var(--muted);
+}
+
+.page h1 {
+  font-size: clamp(30px, 4.6vw, 64px);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.08;
+  margin: 0.35em 0 0.3em;
+}
+
+.page h2 {
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  margin: 3.5rem 0 1.2rem;
+  color: var(--muted);
+}
+
+.page p {
+  max-width: 62ch;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.link-underline {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-underline-position: under;
+}
+
+:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
