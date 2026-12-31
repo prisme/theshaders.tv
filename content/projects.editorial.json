@@ -182,26 +182,54 @@
    "city": "",
    "kinds": {
     "en": [
-     "real-time music video",
+     "interactive music experience",
      "webGL / WebAudio"
     ],
     "fr": [
-     "clip temps réel",
+     "expérience musicale interactive",
      "WebGL / WebAudio"
     ]
    },
    "summary": {
-    "en": "Yara n Yared — real-time music video in WebGL and WebAudio, 2015.",
-    "fr": "Yara n Yared — clip musical temps réel en WebGL et WebAudio, 2015."
+    "en": "Yara'N'Yared — interactive musical experience for Gabriel Yared and Yara Lapidus, built at Ultranoir (2015).",
+    "fr": "Yara'N'Yared — expérience musicale interactive pour Gabriel Yared et Yara Lapidus, réalisée chez Ultranoir (2015)."
    },
    "body": {
-    "en": "Yara n Yared (YnY): a real-time music video built with WebGL and WebAudio — wireframe terrain, a vertical beam and a cosmic cloud carrying the YY monogram. Two stills survive from the 2015 piece.",
-    "fr": "Yara n Yared (YnY) : un clip musical temps réel construit en WebGL et WebAudio — relief en fil de fer, faisceau vertical et nuage cosmique portant le monogramme YY. Deux images subsistent de la pièce de 2015."
+    "en": "Made at Ultranoir in 2015 (Jérémy Saint-Prix, lead developer): an interactive 3D music experience in WebGL and WebAudio staging the sound world of the album Yara'N'Yared by Gabriel Yared and Yara Lapidus. The site turns the music into a visual, sonic space — awarded Awwwards and FWA.",
+    "fr": "Réalisée chez Ultranoir en 2015 (Jérémy Saint-Prix, lead développeur) : une expérience musicale 3D interactive en WebGL et WebAudio mettant en scène l'univers sonore de l'album Yara'N'Yared de Gabriel Yared et Yara Lapidus. Le site transforme la musique en un espace visuel et sonore — récompensé aux Awwwards et FWA."
    },
-   "credits": [],
+   "credits": [
+    {
+     "role": {
+      "en": "Studio",
+      "fr": "Studio"
+     },
+     "name": "Ultranoir"
+    },
+    {
+     "role": {
+      "en": "Lead developer",
+      "fr": "Développeur lead"
+     },
+     "name": "Jérémy Saint-Prix"
+    },
+    {
+     "role": {
+      "en": "Clients",
+      "fr": "Clients"
+     },
+     "name": "Gabriel Yared, Yara Lapidus"
+    }
+   ],
    "cover": "yy-03-6F1C.jpg",
    "reels": [],
-   "status": "review"
+   "status": "review",
+   "links": [
+    {
+     "label": "Ultranoir — Yara'N'Yared ↗",
+     "href": "https://www.ultranoir.com/fr/projets/yaranyared-1417.html"
+    }
+   ]
   },
   {
    "slug": "insomnia",

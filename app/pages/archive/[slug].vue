@@ -55,6 +55,11 @@ useSeoMeta({
           <dd>{{ c.name || "—" }}</dd>
         </div>
       </dl>
+      <ul v-if="(project.links || []).length" class="project__links">
+        <li v-for="(l, i) in project.links" :key="i">
+          <a class="link-underline" :href="l.href" target="_blank" rel="noopener">{{ l.label }}</a>
+        </li>
+      </ul>
     </header>
 
     <section v-if="project.videos.length" class="project__section">
@@ -116,6 +121,12 @@ useSeoMeta({
 }
 .project__credit dd {
   margin: 0;
+}
+.project__links {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  font-size: 0.9em;
 }
 .project__section {
   margin-top: 1rem;
